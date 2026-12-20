@@ -34,6 +34,6 @@ If a site/system uses this cursor package, it is welcome to show it @. @.
 
 ## 许可要求(Licensing Requirements)
 
-在遵守 [MIT NC](LICENSE) 的前提下，你可以以任何形式在合理署名的情况下免费使用，但是严禁以任何形式售卖，否则自动收回使用授权。
+在遵守 [MIT under Responsible Source](LICENSE) 的前提下，你可以以任何形式在合理署名的情况下免费使用，但是严禁以任何形式售卖，否则自动收回使用授权。
 
-Subject to [MIT NC](LICENSE), you can use it for free in any form with reasonable attribution, but selling it in any form is strictly prohibited, otherwise the license to use it is automatically withdrawn.
+Subject to [MIT under Responsible Source](LICENSE), you can use it for free in any form with reasonable attribution, but selling it in any form is strictly prohibited, otherwise the license to use it is automatically withdrawn.
